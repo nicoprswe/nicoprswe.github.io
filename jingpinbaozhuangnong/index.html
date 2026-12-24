@@ -1,0 +1,682 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精品包装农产品_礼盒装农特产_高端农产品伴手礼</title>
+<meta name="description" content="精品包装农产品品牌禾采源，专注礼盒装农特产品、高端农产品伴手礼与企业定制农礼，原产地直供、可溯源、礼盒设计考究，支持一件代发与批量定制。">
+<meta name="keywords" content="精品包装农产品,礼盒装农特产,高端农产品伴手礼">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6b4f;
+  --brand-dark:#154c38;
+  --brand-light:#e6f2ed;
+  --accent:#c8892c;
+  --accent-light:#fdf3e3;
+  --ink:#1d2b26;
+  --ink-soft:#4a5b54;
+  --line:#dbe6e1;
+  --bg:#f5f9f7;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(21,76,56,.10);
+  --shadow-hover:0 14px 38px rgba(21,76,56,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .5em;font-weight:700;letter-spacing:.5px}
+h1{font-size:clamp(1.7rem,4.4vw,2.9rem)}
+h2{font-size:clamp(1.35rem,3vw,2.05rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:3px;color:var(--accent);font-weight:700;margin-bottom:.6rem;text-transform:uppercase}
+.section-head{max-width:720px;margin-bottom:2rem}
+.section-head p{color:var(--ink-soft)}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.25s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:transparent;border-color:#fff;color:#fff}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.16)}
+.btn-out{border-color:var(--brand);color:var(--brand);background:#fff}
+.btn-out:hover,.btn-out:focus-visible{background:var(--brand-light)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:50;background:rgba(245,249,247,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand);letter-spacing:1px}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;background:linear-gradient(140deg,var(--brand),#2f9d72);
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;flex:0 0 auto;
+}
+.nav-links{display:flex;align-items:center;gap:1.6rem;list-style:none;margin:0;padding:0;font-size:.93rem}
+.nav-links a{color:var(--ink-soft);font-weight:500;padding:.3rem 0;position:relative;transition:color .2s}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--accent);transition:width .25s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand)}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem;cursor:pointer}
+.burger span{display:block;width:20px;height:2px;background:var(--brand);margin:4px 0;border-radius:2px}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#14483a 0%,#1f6b4f 48%,#2c8a63 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(560px 340px at 88% 18%,rgba(200,137,44,.35),transparent 62%),
+    radial-gradient(480px 320px at 6% 88%,rgba(255,255,255,.12),transparent 60%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.4rem);align-items:center;padding:clamp(2.6rem,6vw,4.4rem) 0}
+.hero h1{color:#fff;text-wrap:balance}
+.hero h1 em{font-style:normal;color:#ffd79a}
+.hero-lead{font-size:1.03rem;color:#e2f0ea;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.24)}
+.hero-stats b{display:block;font-size:1.5rem;color:#ffd79a;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#cfe4db}
+.hero-visual{border-radius:22px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.25)}
+.hero-visual img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* feature cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#bdd8cd}
+.card h3{color:var(--brand-dark);margin-bottom:.35rem}
+.card p{color:var(--ink-soft);font-size:.92rem;margin:0}
+.card-ico{width:44px;height:44px;border-radius:12px;background:var(--brand-light);color:var(--brand);display:grid;place-items:center;font-size:1.2rem;margin-bottom:.9rem;font-weight:700}
+
+/* products */
+.products{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  padding:.45rem 1.05rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-size:.86rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.searchbar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.searchbar input{
+  flex:1 1 260px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:10px;font-size:.93rem;
+  font-family:inherit;background:#fbfdfc;color:var(--ink);
+}
+.searchbar input:focus{border-color:var(--brand);background:#fff}
+.card-media{position:relative;border-radius:12px;overflow:hidden;margin-bottom:1rem}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(21,76,56,.9);color:#fff;
+  font-size:.72rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.price{color:var(--accent);font-weight:700;font-size:1.02rem}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.8rem}
+.like{
+  display:inline-flex;align-items:center;gap:.35rem;background:var(--brand-light);border:none;
+  color:var(--brand-dark);font-size:.82rem;padding:.35rem .75rem;border-radius:999px;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.like:hover{background:#d3e8de}
+.like.on{background:var(--accent);color:#fff}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2.4rem 0;font-size:.95rem}
+
+/* craft / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{position:relative;padding-left:1.9rem;margin-bottom:.75rem;color:var(--ink-soft);font-size:.95rem}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.25rem;height:1.25rem;border-radius:50%;
+  background:var(--brand-light);color:var(--brand);font-size:.75rem;display:grid;place-items:center;font-weight:800;
+}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);margin-top:1.4rem}
+.timeline-item{position:relative;margin-bottom:1.7rem}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.95rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px var(--accent-light);
+}
+.timeline-item h3{font-size:1rem;margin-bottom:.15rem;color:var(--brand-dark)}
+.timeline-item p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* faq */
+.faq{background:#fff;border-top:1px solid var(--line)}
+.faq-list{display:grid;gap:.7rem;max-width:900px}
+.qa{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fbfdfc}
+.qa summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;list-style:none;font-size:.96rem;
+}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"＋";color:var(--accent);font-weight:700;font-size:1.05rem}
+.qa[open] summary::after{content:"－"}
+.qa[open] summary{background:var(--brand-light)}
+.qa .qa-body{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.92rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#154c38,#1f6b4f 55%,#2c8a63);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);text-align:center;margin-bottom:3rem;
+}
+.cta h2{color:#fff}
+.cta p{color:#d7ebe3;max-width:44em;margin-inline:auto}
+.cta-actions{display:flex;justify-content:center;gap:.8rem;flex-wrap:wrap;margin-top:1.3rem}
+
+/* footer */
+footer{background:#12241d;color:#a9c2b7;padding:3rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.5rem}
+footer a:hover{color:#ffd79a}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7f9a8e;
+}
+.copy-btn,.top-btn{
+  cursor:pointer;font-family:inherit;border:1px solid rgba(255,255,255,.22);background:transparent;
+  color:#cfe4db;border-radius:999px;padding:.35rem .9rem;font-size:.8rem;transition:.2s;
+}
+.copy-btn:hover,.top-btn:hover{background:rgba(255,255,255,.1);color:#fff}
+.top-btn{position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;background:var(--brand);color:#fff;border-color:transparent;padding:.7rem .95rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s}
+.top-btn.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);background:#12241d;color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.86rem;z-index:80;opacity:0;pointer-events:none;transition:.3s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-inner{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem 4vw 1rem;
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links li{padding:.65rem 0;border-bottom:1px solid var(--line)}
+  .nav-links li:last-child{border-bottom:none}
+  .grid-3,.grid-4{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .hero-stats b{font-size:1.25rem}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .logo{font-size:1.02rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"精品包装农产品·禾采源",
+  "alternateName":"禾采源精品包装农产品",
+  "description":"专注精品包装农产品、礼盒装农特产与高端农产品伴手礼的品牌运营商，提供企业定制农礼与原产地直供服务。",
+  "url":"https://example.com/",
+  "areaServed":"中国",
+  "foundingDate":"2013",
+  "slogan":"好农货，值得一套好包装",
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"五谷丰登礼盒装农特产"}},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"高山茶油精品包装农产品"}},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"企业定制高端农产品伴手礼"}}
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="禾采源精品包装农产品 返回首页">
+      <span class="logo-mark" aria-hidden="true">禾</span>
+      <span>精品包装农产品</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#advantages">包装优势</a></li>
+      <li><a href="#products">礼盒甄选</a></li>
+      <li><a href="#craft">设计工艺</a></li>
+      <li><a href="#origin">产地溯源</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#contact">合作咨询</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">ORIGIN·GIFT·CRAFT</span>
+        <h1>精品包装农产品，让山野好味<em>体面抵达</em></h1>
+        <p class="hero-lead">禾采源把原产地的谷物、茶油、菌菇与鲜果装进一套考究的礼盒，用可溯源的产地凭证、环保材质与细致的开启体验，让礼盒装农特产既是心意，也是可靠的口粮。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">浏览礼盒甄选</a>
+          <a class="btn btn-ghost" href="#contact">获取企业定制报价</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12 年</b><span>农产品包装运营经验</span></div>
+          <div><b>86 款</b><span>在售精品包装农产品</span></div>
+          <div><b>31 省</b><span>礼盒装农特产配送覆盖</span></div>
+          <div><b>4.9 分</b><span>高端农产品伴手礼口碑</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1607349913338-fca6f7fc42d0?auto=format&fit=crop&w=1200&q=80" alt="精品包装农产品的木质礼盒装农特产陈列，内含谷物与干货" loading="eager" width="1200" height="900">
+      </div>
+    </div>
+  </section>
+
+  <section id="advantages">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">WHY US</span>
+        <h2>为什么精品包装农产品值得被认真对待</h2>
+        <p>散装农产拼的是价格，精品包装农产品拼的是信任。我们把包装当作一层保护、一次说明、一份礼数的载体，让消费者拆箱的那一刻就读懂产品。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">源</div>
+          <h3>产地直供</h3>
+          <p>与 27 个县级产区长期合作，谷物、茶油、菌菇当季采收后 48 小时内进入分选，减少中间转手带来的损耗与信息失真。</p>
+        </article>
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">证</div>
+          <h3>一码溯源</h3>
+          <p>每盒精品包装农产品附独立溯源码，扫码可见种植地块、采收日期、检测结果与包装批次，礼盒装农特产也能讲清来历。</p>
+        </article>
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">礼</div>
+          <h3>礼盒美学</h3>
+          <p>由包装设计师与农人共同打磨结构，内衬分格、独立小袋、封签与手提方式都围绕送礼场景设计，兼顾体面与实用。</p>
+        </article>
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">环</div>
+          <h3>环保材质</h3>
+          <p>主材采用 FSC 认证纸板与可降解内托，减少塑封比例，礼盒可二次收纳，让高端农产品伴手礼不成为一次性负担。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="products" id="products">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">SELECTION</span>
+        <h2>礼盒甄选：在售精品包装农产品</h2>
+        <p>按送礼场景与预算快速筛选，全部为礼盒装农特产。点击分类或输入关键词即可实时过滤当前列表。</p>
+      </div>
+
+      <div class="searchbar">
+        <input type="search" id="searchInput" placeholder="搜索：茶油 / 菌菇 / 五谷 / 企业定制 …" aria-label="搜索精品包装农产品">
+        <button class="btn btn-out" type="button" id="resetBtn">清空筛选</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="产品分类筛选">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="grain" type="button">五谷杂粮</button>
+        <button class="chip" data-cat="oil" type="button">山茶油</button>
+        <button class="chip" data-cat="mushroom" type="button">山珍菌菇</button>
+        <button class="chip" data-cat="corp" type="button">企业定制</button>
+      </div>
+
+      <div class="grid grid-3" id="productGrid">
+        <article class="card product" data-cat="grain" data-key="五谷丰登 杂粮礼盒 粗粮">
+          <div class="card-media">
+            <span class="tag">当季新品</span>
+            <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=900&q=80" alt="五谷丰登杂粮礼盒装农特产，内含小米红豆与黑米" loading="lazy" width="900" height="560">
+          </div>
+          <h3>五谷丰登杂粮礼盒</h3>
+          <p>七种当季粗粮分格独立包装，附煮粥与焖饭配比卡，适合节令走访与长辈馈赠。</p>
+          <div class="card-foot">
+            <span class="price">￥168 / 盒</span>
+            <button class="like" type="button" data-likes="126"><span aria-hidden="true">♡</span> <b>126</b></button>
+          </div>
+        </article>
+
+        <article class="card product" data-cat="oil" data-key="高山 山茶油 精品包装农产品">
+          <div class="card-media">
+            <span class="tag">口碑款</span>
+            <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=900&q=80" alt="高山冷榨山茶油精品包装农产品礼盒，深绿瓶身配手绘封签" loading="lazy" width="900" height="560">
+          </div>
+          <h3>高山冷榨山茶油礼盒</h3>
+          <p>高原油茶籽低温冷榨，酸价与过氧化值双项检测，双瓶对开结构，商务送礼更稳当。</p>
+          <div class="card-foot">
+            <span class="price">￥328 / 盒</span>
+            <button class="like" type="button" data-likes="214"><span aria-hidden="true">♡</span> <b>214</b></button>
+          </div>
+        </article>
+
+        <article class="card product" data-cat="mushroom" data-key="山珍 菌菇 干货 礼盒装农特产">
+          <div class="card-media">
+            <span class="tag">节礼热门</span>
+            <img src="https://images.unsplash.com/photo-1504545102780-26774c1bb073?auto=format&fit=crop&w=900&q=80" alt="山珍菌菇干货礼盒装农特产，包含香菇与木耳的独立小袋" loading="lazy" width="900" height="560">
+          </div>
+          <h3>山珍菌菇五拼礼盒</h3>
+          <p>香菇、木耳、茶树菇等五种山货独立小袋，附泡发说明，家庭厨房与餐饮客户都合用。</p>
+          <div class="card-foot">
+            <span class="price">￥198 / 盒</span>
+            <button class="like" type="button" data-likes="167"><span aria-hidden="true">♡</span> <b>167</b></button>
+          </div>
+        </article>
+
+        <article class="card product" data-cat="corp" data-key="企业定制 高端农产品伴手礼 礼盒">
+          <div class="card-media">
+            <span class="tag">可按需定制</span>
+            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80" alt="企业定制高端农产品伴手礼礼盒，可烫印企业标识" loading="lazy" width="900" height="560">
+          </div>
+          <h3>企业定制农礼套装</h3>
+          <p>支持礼盒尺寸、内衬内容与烫印标识定制，50 套起订，含贺卡代写与分地址配送服务。</p>
+          <div class="card-foot">
+            <span class="price">面议</span>
+            <button class="like" type="button" data-likes="92"><span aria-hidden="true">♡</span> <b>92</b></button>
+          </div>
+        </article>
+
+        <article class="card product" data-cat="grain" data-key="有机 小米 粥米 精品包装">
+          <div class="card-media">
+            <span class="tag">家庭装</span>
+            <img src="https://images.unsplash.com/photo-1595855759920-86582396756a?auto=format&fit=crop&w=900&q=80" alt="小米粥米精品包装农产品礼盒，透明窗可见金黄小米" loading="lazy" width="900" height="560">
+          </div>
+          <h3>金穗小米粥米礼盒</h3>
+          <p>低海拔旱地小米，颗粒圆润、熬煮出油，六罐装便于日常分次取用。</p>
+          <div class="card-foot">
+            <span class="price">￥128 / 盒</span>
+            <button class="like" type="button" data-likes="108"><span aria-hidden="true">♡</span> <b>108</b></button>
+          </div>
+        </article>
+
+        <article class="card product" data-cat="oil" data-key="核桃油 母婴 礼盒装农特产">
+          <div class="card-media">
+            <span class="tag">小规格</span>
+            <img src="https://images.unsplash.com/photo-1519692933481-e162a57d6721?auto=format&fit=crop&w=900&q=80" alt="核桃油礼盒装农特产，小瓶装适合母婴与轻食场景" loading="lazy" width="900" height="560">
+          </div>
+          <h3>冷榨核桃油轻享装</h3>
+          <p>小瓶避光设计，开封后不易氧化，凉拌与辅食场景友好，包装附营养小贴士。</p>
+          <div class="card-foot">
+            <span class="price">￥236 / 盒</span>
+            <button class="like" type="button" data-likes="74"><span aria-hidden="true">♡</span> <b>74</b></button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>暂时没有匹配的精品包装农产品，试试其他关键词或清空筛选。</p>
+    </div>
+  </section>
+
+  <section id="craft">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">DESIGN &amp; CRAFT</span>
+        <h2>包装不是外壳，是把农货讲清楚的语言</h2>
+        <p>一套合格的精品包装农产品，需要在防潮、防压、防串味之外，完成信息传递：产地在哪里、什么时候收的、怎么保存、怎么吃。我们从结构设计开始介入，把这些问题落到纸面上。</p>
+        <ul class="checklist">
+          <li>结构先行：内托分格与缓冲层同时满足运输跌落与开箱仪式感。</li>
+          <li>信息完整：品名、产地、净含量、储存方式与食用建议印在同一视觉动线内。</li>
+          <li>材质克制：减少塑封与过度装饰，礼盒可留作收纳，降低一次性浪费。</li>
+          <li>打样确认：正式量产前提供实样与色彩校样，确认后才开模印刷。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1595246140625-573b715d11dc?auto=format&fit=crop&w=1000&q=80" alt="设计师在工作台打样精品包装农产品礼盒，旁边摆放农特产样品" loading="lazy" width="1000" height="800">
+      </div>
+    </div>
+  </section>
+
+  <section id="origin">
+    <div class="wrap split">
+      <div>
+        <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1000&q=80" alt="产区谷仓与正在装袋的谷物，展示精品包装农产品的原产地环节" loading="lazy" width="1000" height="800">
+      </div>
+      <div>
+        <span class="eyebrow">TRACEABILITY</span>
+        <h2>从田头到礼盒的四道关口</h2>
+        <p>礼盒装农特产最容易出现的问题是“好包装装普通货”。我们用固定的四道关口，把包装和品质绑在同一条线上。</p>
+        <div class="timeline">
+          <div class="timeline-item">
+            <h3>产区准入</h3>
+            <p>合作产区需提供种植记录与近两年农残检测，首次合作前完成实地查看与土壤采样。</p>
+          </div>
+          <div class="timeline-item">
+            <h3>分选定级</h3>
+            <p>按含水率、颗粒完整度与杂质比例分级，只有达到礼盒标准的部分才进入精品包装农产品产线。</p>
+          </div>
+          <div class="timeline-item">
+            <h3>洁净包装</h3>
+            <p>独立小袋在洁净车间完成分装，充氮或避光处理，包装喷码记录日期与批次。</p>
+          </div>
+          <div class="timeline-item">
+            <h3>入盒复核</h3>
+            <p>入盒前逐盒复核重量、内托与随盒说明，随机抽取留样，形成可追溯的批次档案。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于精品包装农产品的常见问题</h2>
+        <p>把下单前最常被问到的问题集中放在这里，点击即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <details class="qa" open>
+          <summary>礼盒装农特产和普通散装农产品有什么区别？</summary>
+          <div class="qa-body">散装农产重在性价比，精品包装农产品重在稳定与体面。我们在分选标准、洁净分装、信息标注与运输防护上更严格，礼盒内独立小袋便于保鲜与分次食用，也更适合作为礼品或企业福利送出。</div>
+        </details>
+        <details class="qa">
+          <summary>高端农产品伴手礼支持企业定制吗？起订量是多少？</summary>
+          <div class="qa-body">支持。可定制的内容包括外盒尺寸、配色、内衬与所装品类、企业标识烫印、贺卡代写以及分地址配送。常规款 50 套起订，定制结构款 200 套起订，打样周期约 5 至 8 个工作日。</div>
+        </details>
+        <details class="qa">
+          <summary>包装上的溯源码能查到什么信息？</summary>
+          <div class="qa-body">扫码后可查看产区名称、种植地块、采收批次、检测报告摘要、包装日期与储存建议，并提示最佳食用窗口。不同品类展示字段略有差异，但批次信息与包装喷码一致。</div>
+        </details>
+        <details class="qa">
+          <summary>保质期和储存方式怎么安排更合适？</summary>
+          <div class="qa-body">谷类建议阴凉干燥存放，开封后尽快放入密封罐；食用油避光保存并远离灶台；菌菇干货保持干燥，泡发后不建议隔夜。礼盒外盒均印有对应的储存提示，送礼时随手一句提醒更显用心。</div>
+        </details>
+        <details class="qa">
+          <summary>运输破损或礼盒变形怎么处理？</summary>
+          <div class="qa-body">多数礼盒采用加厚外箱与缓冲结构。若收到时出现变形、受潮或漏装，可在签收后 48 小时内联系客服并提供开箱照片，我们核实后按补齐或更换处理，定制批次可单独协调补发。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <span class="eyebrow" style="color:#ffd79a">START A PROJECT</span>
+        <h2>需要一套能拿得出手的精品包装农产品礼盒？</h2>
+        <p>告诉我们送礼对象、预算区间与预计数量，我们会在一个工作日内给出可选品类与包装方案建议。</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#products" style="background:#ffd79a;color:#154c38">先看礼盒甄选</a>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接分享</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>禾采源 · 精品包装农产品</h3>
+        <p>深耕精品包装农产品与礼盒装农特产领域，我们坚持原产地直供与可溯源，把好农货装进值得送的礼盒。</p>
+      </div>
+      <div>
+        <h3>产品品类</h3>
+        <ul>
+          <li><a href="#products">五谷杂粮礼盒</a></li>
+          <li><a href="#products">山茶油礼盒</a></li>
+          <li><a href="#products">山珍菌菇礼盒</a></li>
+          <li><a href="#products">企业定制农礼</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul>
+          <li><a href="#advantages">包装优势</a></li>
+          <li><a href="#craft">设计工艺</a></li>
+          <li><a href="#origin">产地溯源</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>合作方式</h3>
+        <ul>
+          <li>企业福利与年节礼赠</li>
+          <li>渠道分销与一件代发</li>
+          <li>联名礼盒开发</li>
+          <li>产区代运营包装方案</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 禾采源 精品包装农产品 · 礼盒装农特产 · 高端农产品伴手礼</span>
+      <span>页面更新时间：2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到页面顶部">回到顶部</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 分类筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var products = Array.prototype.slice.call(document.querySelectorAll('.product'));
+  var searchInput = document.getElementById('searchInput');
+  var resetBtn = document.getElementById('resetBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all', keyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    products.forEach(function(p){
+      var catOk = (activeCat === 'all') || (p.dataset.cat === activeCat);
+      var keyOk = !keyword || (p.dataset.key + p.textContent).toLowerCase().indexOf(keyword) > -1;
+      var show = catOk && keyOk;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      activeCat = c.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', function(){
+    keyword = searchInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+  resetBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    keyword = '';
+    activeCat = 'all';
+    chips.forEach(function(x){ x.classList.remove('active'); });
+    chips[0].classList.add('active');
+    applyFilter();
+    showToast('已清空筛选条件');
+  });
+
+  /* 点赞计数 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.likes, 10);
+      var b = btn.querySelector('b');
+      var on = btn.classList.toggle('on');
+      b.textContent = on ? base + 1 : base;
+      btn.querySelector('span').textContent = on ? '♥' : '♡';
+    });
+  });
+
+  /* 复制链接 Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给同事或朋友');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ topBtn.classList.add('show'); } else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
